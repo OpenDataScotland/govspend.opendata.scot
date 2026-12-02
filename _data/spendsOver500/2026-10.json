@@ -1,0 +1,762 @@
+[
+    {
+        "Directorate":"Corporate Operations Directorate",
+        "Merchant Name":"Postman Team (Annual)",
+        "Merchant Category Name":"Computer Software Stores",
+        "Transaction Date":"22\/10\/2026",
+        "Transaction Amount":527.04,
+        "Expense Description":"Specialist software - renewal"
+    },
+    {
+        "Directorate":"Directorate For Agriculture And Rural Economy",
+        "Merchant Name":"Blake",
+        "Merchant Category Name":"Nondurable Goods (Not Elsewhere Classified)",
+        "Transaction Date":"15\/10\/2026",
+        "Transaction Amount":2298.0,
+        "Expense Description":"Specialist laboratory equipment"
+    },
+    {
+        "Directorate":"Directorate For Agriculture And Rural Economy",
+        "Merchant Name":"Chrtd Inst Hort",
+        "Merchant Category Name":"Organizations, Membership-Not Elsewhere Classified",
+        "Transaction Date":"28\/10\/2026",
+        "Transaction Amount":501.0,
+        "Expense Description":"External event - fees"
+    },
+    {
+        "Directorate":"Directorate For Agriculture And Rural Economy",
+        "Merchant Name":"Fireprotonl",
+        "Merchant Category Name":"Electronic Sales",
+        "Transaction Date":"29\/10\/2026",
+        "Transaction Amount":774.82,
+        "Expense Description":"Specialist laboratory equipment"
+    },
+    {
+        "Directorate":"Directorate For Agriculture And Rural Economy",
+        "Merchant Name":"Mol Functional Fluency",
+        "Merchant Category Name":"Schools & Educational Svc-Not Elsewhere Classified",
+        "Transaction Date":"05\/10\/2026",
+        "Transaction Amount":1317.25,
+        "Expense Description":"External training course - fees"
+    },
+    {
+        "Directorate":"Directorate For Agriculture And Rural Economy",
+        "Merchant Name":"Optimal Workshop",
+        "Merchant Category Name":"Comp Programing,Data Prcsng,Intgrtd Sys Dsgn Srvs",
+        "Transaction Date":"13\/10\/2026",
+        "Transaction Amount":1862.88,
+        "Expense Description":"Specialist software - renewal"
+    },
+    {
+        "Directorate":"Directorate For Agriculture And Rural Economy",
+        "Merchant Name":"Qa.Com",
+        "Merchant Category Name":"Schools & Educational Svc-Not Elsewhere Classified",
+        "Transaction Date":"14\/10\/2026",
+        "Transaction Amount":1800.0,
+        "Expense Description":"External training course - fees"
+    },
+    {
+        "Directorate":"Directorate For Agriculture And Rural Economy",
+        "Merchant Name":"Rs Sales & Distributio",
+        "Merchant Category Name":"Miscellaneous And Specialty Retail Stores",
+        "Transaction Date":"19\/10\/2026",
+        "Transaction Amount":1112.4,
+        "Expense Description":"Scientific equipment"
+    },
+    {
+        "Directorate":"Directorate For Agriculture And Rural Economy",
+        "Merchant Name":"Screwfix Direct",
+        "Merchant Category Name":"Building Materials, Lumber Stores",
+        "Transaction Date":"15\/10\/2026",
+        "Transaction Amount":692.0,
+        "Expense Description":"Scientific equipment"
+    },
+    {
+        "Directorate":"Directorate For Agriculture And Rural Economy",
+        "Merchant Name":"Sp Chefstuff",
+        "Merchant Category Name":"Industrial Supplies Not Elsewhere Classified",
+        "Transaction Date":"29\/10\/2026",
+        "Transaction Amount":534.0,
+        "Expense Description":"Specialist laboratory equipment"
+    },
+    {
+        "Directorate":"Directorate For Agriculture And Rural Economy",
+        "Merchant Name":"The Knowledge Academy",
+        "Merchant Category Name":"Schools & Educational Svc-Not Elsewhere Classified",
+        "Transaction Date":"23\/10\/2026",
+        "Transaction Amount":1999.2,
+        "Expense Description":"External training course - fees"
+    },
+    {
+        "Directorate":"Directorate For Agriculture And Rural Economy",
+        "Merchant Name":"Unisto Limited",
+        "Merchant Category Name":"Miscellaneous And Specialty Retail Stores",
+        "Transaction Date":"29\/10\/2026",
+        "Transaction Amount":5500.0,
+        "Expense Description":"Specialist laboratory equipment - repair"
+    },
+    {
+        "Directorate":"Directorate For Agriculture And Rural Economy",
+        "Merchant Name":"Unisto Limited",
+        "Merchant Category Name":"Miscellaneous And Specialty Retail Stores",
+        "Transaction Date":"29\/10\/2026",
+        "Transaction Amount":5500.0,
+        "Expense Description":"Specialist laboratory equipment - repair"
+    },
+    {
+        "Directorate":"Directorate For Agriculture And Rural Economy",
+        "Merchant Name":"Unisto Limited",
+        "Merchant Category Name":"Miscellaneous And Specialty Retail Stores",
+        "Transaction Date":"29\/10\/2026",
+        "Transaction Amount":5500.0,
+        "Expense Description":"Specialist laboratory equipment - repair"
+    },
+    {
+        "Directorate":"Directorate For Agriculture And Rural Economy",
+        "Merchant Name":"Unisto Limited",
+        "Merchant Category Name":"Miscellaneous And Specialty Retail Stores",
+        "Transaction Date":"29\/10\/2026",
+        "Transaction Amount":4650.0,
+        "Expense Description":"Specialist laboratory equipment - repair"
+    },
+    {
+        "Directorate":"Directorate For Agriculture And Rural Economy",
+        "Merchant Name":"Warners Group Pubs Plc",
+        "Merchant Category Name":"Consulting, Management, And Public Relations Svcs",
+        "Transaction Date":"07\/10\/2026",
+        "Transaction Amount":1932.0,
+        "Expense Description":"External event - fees"
+    },
+    {
+        "Directorate":"Directorate For Agriculture And Rural Economy",
+        "Merchant Name":"Www.Haymarket.Com",
+        "Merchant Category Name":"Organizations, Membership-Not Elsewhere Classified",
+        "Transaction Date":"13\/10\/2026",
+        "Transaction Amount":3099.0,
+        "Expense Description":"Professional subscription - fees"
+    },
+    {
+        "Directorate":"Directorate For Agriculture And Rural Economy",
+        "Merchant Name":"Www.Inpd.Co.Uk",
+        "Merchant Category Name":"Schools & Educational Svc-Not Elsewhere Classified",
+        "Transaction Date":"26\/10\/2026",
+        "Transaction Amount":3009.0,
+        "Expense Description":"External training course - fees"
+    },
+    {
+        "Directorate":"Directorate For Agriculture And Rural Economy",
+        "Merchant Name":"Www.Lawscot.Org.Uk",
+        "Merchant Category Name":"Attorneys, Legal Services",
+        "Transaction Date":"02\/10\/2026",
+        "Transaction Amount":1031.0,
+        "Expense Description":"Professional subscription - fees"
+    },
+    {
+        "Directorate":"Directorate For Chief Operating Officer, Nhs Scotland",
+        "Merchant Name":"1599 At The Royal Coll",
+        "Merchant Category Name":"Bar,Lounge,Disco,Nightclub,Tavern-Alcoholic Drinks",
+        "Transaction Date":"28\/10\/2026",
+        "Transaction Amount":750.0,
+        "Expense Description":"External event - room hire"
+    },
+    {
+        "Directorate":"Directorate For Children And Families",
+        "Merchant Name":"Morton Fraser Macrober",
+        "Merchant Category Name":"Attorneys, Legal Services",
+        "Transaction Date":"06\/10\/2026",
+        "Transaction Amount":2463.24,
+        "Expense Description":"External support services"
+    },
+    {
+        "Directorate":"Directorate For Communications And Ministerial Support",
+        "Merchant Name":"Adobe Adobe",
+        "Merchant Category Name":"Computer Software Stores",
+        "Transaction Date":"05\/10\/2026",
+        "Transaction Amount":773.86,
+        "Expense Description":"Professional subscription - fees"
+    },
+    {
+        "Directorate":"Directorate For Communications And Ministerial Support",
+        "Merchant Name":"Iceland Radstefnur Ehf",
+        "Merchant Category Name":"Business Services-Not Elsewhere Classified",
+        "Transaction Date":"19\/10\/2026",
+        "Transaction Amount":568.66,
+        "Expense Description":"External conference - fees"
+    },
+    {
+        "Directorate":"Directorate For Communications And Ministerial Support",
+        "Merchant Name":"Lexisnexisuk",
+        "Merchant Category Name":"Miscellaneous Publishing And Printing",
+        "Transaction Date":"22\/10\/2026",
+        "Transaction Amount":1636.46,
+        "Expense Description":"Professional subscription - fees"
+    },
+    {
+        "Directorate":"Directorate For Communications And Ministerial Support",
+        "Merchant Name":"Lochcarron Of Scotland",
+        "Merchant Category Name":"Family Clothing Stores",
+        "Transaction Date":"23\/10\/2026",
+        "Transaction Amount":600.0,
+        "Expense Description":"External event - material"
+    },
+    {
+        "Directorate":"Directorate For Communications And Ministerial Support",
+        "Merchant Name":"Vmo Vimeo.Com",
+        "Merchant Category Name":"Direct Marketing-Continuity\/Subscription Merchants",
+        "Transaction Date":"01\/10\/2026",
+        "Transaction Amount":1008.0,
+        "Expense Description":"Professional subscription - fees"
+    },
+    {
+        "Directorate":"Directorate For Culture And External Affairs",
+        "Merchant Name":"Bkg Hotel At Booking.C",
+        "Merchant Category Name":"Travel Agencies And Tour Operators",
+        "Transaction Date":"07\/10\/2026",
+        "Transaction Amount":1543.31,
+        "Expense Description":"Accommodation - fees"
+    },
+    {
+        "Directorate":"Directorate For Culture And External Affairs",
+        "Merchant Name":"Booking.Com Hotel",
+        "Merchant Category Name":"Lodging-Hotels,Motels,Resorts-Not Classified",
+        "Transaction Date":"18\/10\/2026",
+        "Transaction Amount":3243.93,
+        "Expense Description":"Accommodation - fees"
+    },
+    {
+        "Directorate":"Directorate For Culture And External Affairs",
+        "Merchant Name":"Copy Top",
+        "Merchant Category Name":"Stenographic And Secretarial Support Services",
+        "Transaction Date":"21\/10\/2026",
+        "Transaction Amount":731.03,
+        "Expense Description":"External event - material"
+    },
+    {
+        "Directorate":"Directorate For Culture And External Affairs",
+        "Merchant Name":"Easyjet",
+        "Merchant Category Name":"Easyjet",
+        "Transaction Date":"12\/10\/2026",
+        "Transaction Amount":2779.32,
+        "Expense Description":"Travel costs - flight"
+    },
+    {
+        "Directorate":"Directorate For Culture And External Affairs",
+        "Merchant Name":"Easyjet",
+        "Merchant Category Name":"Easyjet",
+        "Transaction Date":"12\/10\/2026",
+        "Transaction Amount":1432.7,
+        "Expense Description":"Travel costs - flight"
+    },
+    {
+        "Directorate":"Directorate For Culture And External Affairs",
+        "Merchant Name":"Easyjet",
+        "Merchant Category Name":"Easyjet",
+        "Transaction Date":"13\/10\/2026",
+        "Transaction Amount":951.98,
+        "Expense Description":"Travel costs - flight"
+    },
+    {
+        "Directorate":"Directorate For Culture And External Affairs",
+        "Merchant Name":"Loganair6 06822305918250",
+        "Merchant Category Name":"Air Carriers, Airlines-Not Elsewhere Classified",
+        "Transaction Date":"17\/10\/2026",
+        "Transaction Amount":559.98,
+        "Expense Description":"Travel costs - flight"
+    },
+    {
+        "Directorate":"Directorate For Culture And External Affairs",
+        "Merchant Name":"Nobile Christoph",
+        "Merchant Category Name":"Miscellaneous House Furnishing Specialty Shops",
+        "Transaction Date":"16\/10\/2026",
+        "Transaction Amount":677.54,
+        "Expense Description":"External event - material"
+    },
+    {
+        "Directorate":"Directorate For Digital",
+        "Merchant Name":"Cartridge Save",
+        "Merchant Category Name":"Stationery\/Office Supplies\/Printing & Writing Pap.",
+        "Transaction Date":"30\/10\/2026",
+        "Transaction Amount":735.8,
+        "Expense Description":"Office equipment"
+    },
+    {
+        "Directorate":"Directorate For Digital",
+        "Merchant Name":"Dama Uk Ltd",
+        "Merchant Category Name":"Organizations, Membership-Not Elsewhere Classified",
+        "Transaction Date":"27\/10\/2026",
+        "Transaction Amount":540.0,
+        "Expense Description":"Professional membership - fees"
+    },
+    {
+        "Directorate":"Directorate For Digital",
+        "Merchant Name":"Omniplex Learning",
+        "Merchant Category Name":"Computer Software Stores",
+        "Transaction Date":"30\/10\/2026",
+        "Transaction Amount":1834.37,
+        "Expense Description":"Professional subscription – fees"
+    },
+    {
+        "Directorate":"Directorate For Digital",
+        "Merchant Name":"Sapphire",
+        "Merchant Category Name":"Consulting, Management, And Public Relations Svcs",
+        "Transaction Date":"19\/10\/2026",
+        "Transaction Amount":840.0,
+        "Expense Description":"External conference - fees"
+    },
+    {
+        "Directorate":"Directorate For Economic Development",
+        "Merchant Name":"Flywire Strathclyde",
+        "Merchant Category Name":"Schools & Educational Svc-Not Elsewhere Classified",
+        "Transaction Date":"07\/10\/2026",
+        "Transaction Amount":1377.73,
+        "Expense Description":"External training course - fees"
+    },
+    {
+        "Directorate":"Directorate For Legal Services (Solicitor To The Scottish Government)",
+        "Merchant Name":"Law Society Of Scotlan",
+        "Merchant Category Name":"Attorneys, Legal Services",
+        "Transaction Date":"01\/10\/2026",
+        "Transaction Amount":1031.0,
+        "Expense Description":"Professional licence - fees"
+    },
+    {
+        "Directorate":"Directorate For Legal Services (Solicitor To The Scottish Government)",
+        "Merchant Name":"Sra",
+        "Merchant Category Name":"Organizations, Membership-Not Elsewhere Classified",
+        "Transaction Date":"14\/10\/2026",
+        "Transaction Amount":552.0,
+        "Expense Description":"Professional licence - fees"
+    },
+    {
+        "Directorate":"Directorate For Legal Services (Solicitor To The Scottish Government)",
+        "Merchant Name":"Sra",
+        "Merchant Category Name":"Organizations, Membership-Not Elsewhere Classified",
+        "Transaction Date":"19\/10\/2026",
+        "Transaction Amount":552.0,
+        "Expense Description":"Professional licence - fees"
+    },
+    {
+        "Directorate":"Directorate For Legal Services (Solicitor To The Scottish Government)",
+        "Merchant Name":"Sumup Gifford Commun",
+        "Merchant Category Name":"Organizations, Charitable And Social Services",
+        "Transaction Date":"22\/10\/2026",
+        "Transaction Amount":2000.0,
+        "Expense Description":"External event - room hire"
+    },
+    {
+        "Directorate":"Directorate For Marine",
+        "Merchant Name":"Aalco Metals Limited",
+        "Merchant Category Name":"Metal Service Centers And Offices",
+        "Transaction Date":"12\/10\/2026",
+        "Transaction Amount":741.36,
+        "Expense Description":"Vessel scientific equipment"
+    },
+    {
+        "Directorate":"Directorate For Marine",
+        "Merchant Name":"Air Sea Containers",
+        "Merchant Category Name":"Industrial Supplies Not Elsewhere Classified",
+        "Transaction Date":"27\/10\/2026",
+        "Transaction Amount":689.62,
+        "Expense Description":"Vessel scientific equipment"
+    },
+    {
+        "Directorate":"Directorate For Marine",
+        "Merchant Name":"Amazon B04G824A4",
+        "Merchant Category Name":"Miscellaneous General Merchandise",
+        "Transaction Date":"18\/10\/2026",
+        "Transaction Amount":622.57,
+        "Expense Description":"Vessel scientific equipment"
+    },
+    {
+        "Directorate":"Directorate For Marine",
+        "Merchant Name":"Amazon Bt1836W64",
+        "Merchant Category Name":"Miscellaneous General Merchandise",
+        "Transaction Date":"12\/10\/2026",
+        "Transaction Amount":637.99,
+        "Expense Description":"Vessel scientific equipment"
+    },
+    {
+        "Directorate":"Directorate For Marine",
+        "Merchant Name":"Anchor Pumps Co Ltd",
+        "Merchant Category Name":"Plumbing And Heating Equipment",
+        "Transaction Date":"16\/10\/2026",
+        "Transaction Amount":870.0,
+        "Expense Description":"Vessel scientific equipment"
+    },
+    {
+        "Directorate":"Directorate For Marine",
+        "Merchant Name":"Atomscienti",
+        "Merchant Category Name":"Industrial Supplies Not Elsewhere Classified",
+        "Transaction Date":"22\/10\/2026",
+        "Transaction Amount":961.57,
+        "Expense Description":"Vessel scientific equipment"
+    },
+    {
+        "Directorate":"Directorate For Marine",
+        "Merchant Name":"Av Partsmaster",
+        "Merchant Category Name":"Miscellaneous General Merchandise",
+        "Transaction Date":"05\/10\/2026",
+        "Transaction Amount":543.0,
+        "Expense Description":"Specialist IT equipment"
+    },
+    {
+        "Directorate":"Directorate For Marine",
+        "Merchant Name":"Av Partsmaster",
+        "Merchant Category Name":"Miscellaneous General Merchandise",
+        "Transaction Date":"22\/10\/2026",
+        "Transaction Amount":1115.98,
+        "Expense Description":"Vessel scientific equipment"
+    },
+    {
+        "Directorate":"Directorate For Marine",
+        "Merchant Name":"Big Fin Scientific",
+        "Merchant Category Name":"Computer Software Stores",
+        "Transaction Date":"07\/10\/2026",
+        "Transaction Amount":1412.66,
+        "Expense Description":"Vessel scientific equipment"
+    },
+    {
+        "Directorate":"Directorate For Marine",
+        "Merchant Name":"Control Room Solutions",
+        "Merchant Category Name":"Architectural, Engineering, And Surveying Services",
+        "Transaction Date":"30\/10\/2026",
+        "Transaction Amount":974.6,
+        "Expense Description":"Vessel scientific equipment"
+    },
+    {
+        "Directorate":"Directorate For Marine",
+        "Merchant Name":"D.D.Z. Marine Limited",
+        "Merchant Category Name":"General Contractors\/Residential Buildings",
+        "Transaction Date":"01\/10\/2026",
+        "Transaction Amount":4449.55,
+        "Expense Description":"Vessel scientific equipment"
+    },
+    {
+        "Directorate":"Directorate For Marine",
+        "Merchant Name":"D.D.Z. Marine Limited",
+        "Merchant Category Name":"General Contractors\/Residential Buildings",
+        "Transaction Date":"02\/10\/2026",
+        "Transaction Amount":2023.68,
+        "Expense Description":"Vessel engineering equipment - maintenance"
+    },
+    {
+        "Directorate":"Directorate For Marine",
+        "Merchant Name":"Draeger Safety Uk Ltd",
+        "Merchant Category Name":"Dental\/Lab\/Med\/Ophthalmic Hosp Equip & Supplies",
+        "Transaction Date":"01\/10\/2026",
+        "Transaction Amount":1719.96,
+        "Expense Description":"Vessel safety equipment"
+    },
+    {
+        "Directorate":"Directorate For Marine",
+        "Merchant Name":"Echa Microbiology Ltd",
+        "Merchant Category Name":"Dental\/Lab\/Med\/Ophthalmic Hosp Equip & Supplies",
+        "Transaction Date":"20\/10\/2026",
+        "Transaction Amount":2210.0,
+        "Expense Description":"Vessel scientific equipment"
+    },
+    {
+        "Directorate":"Directorate For Marine",
+        "Merchant Name":"Fairlie Quay Marina Lt",
+        "Merchant Category Name":"Marinas, Marine Service\/Supplies",
+        "Transaction Date":"06\/10\/2026",
+        "Transaction Amount":3321.6,
+        "Expense Description":"Vessel scientific equipment"
+    },
+    {
+        "Directorate":"Directorate For Marine",
+        "Merchant Name":"Fairlie Quay Marina Lt",
+        "Merchant Category Name":"Marinas, Marine Service\/Supplies",
+        "Transaction Date":"29\/10\/2026",
+        "Transaction Amount":1107.2,
+        "Expense Description":"Vessel scientific equipment"
+    },
+    {
+        "Directorate":"Directorate For Marine",
+        "Merchant Name":"Ffd",
+        "Merchant Category Name":"Electrical Parts And Equipment",
+        "Transaction Date":"27\/10\/2026",
+        "Transaction Amount":760.45,
+        "Expense Description":"Office equipment"
+    },
+    {
+        "Directorate":"Directorate For Marine",
+        "Merchant Name":"George Anderson And So",
+        "Merchant Category Name":"Nondurable Goods (Not Elsewhere Classified)",
+        "Transaction Date":"23\/10\/2026",
+        "Transaction Amount":618.96,
+        "Expense Description":"Vessel scientific equipment"
+    },
+    {
+        "Directorate":"Directorate For Marine",
+        "Merchant Name":"Glencraft Mattresses",
+        "Merchant Category Name":"Equip, Furniture, Home Furnshngs Strs (Excpt Appl)",
+        "Transaction Date":"09\/10\/2026",
+        "Transaction Amount":768.0,
+        "Expense Description":"Vessel scientific equipment"
+    },
+    {
+        "Directorate":"Directorate For Marine",
+        "Merchant Name":"Hilton Instruments",
+        "Merchant Category Name":"Industrial Supplies Not Elsewhere Classified",
+        "Transaction Date":"02\/10\/2026",
+        "Transaction Amount":623.64,
+        "Expense Description":"Vessel scientific equipment"
+    },
+    {
+        "Directorate":"Directorate For Marine",
+        "Merchant Name":"Hilton Instruments",
+        "Merchant Category Name":"Industrial Supplies Not Elsewhere Classified",
+        "Transaction Date":"21\/10\/2026",
+        "Transaction Amount":972.38,
+        "Expense Description":"External training course - fees"
+    },
+    {
+        "Directorate":"Directorate For Marine",
+        "Merchant Name":"It Energy",
+        "Merchant Category Name":"Computer Software Stores",
+        "Transaction Date":"01\/10\/2026",
+        "Transaction Amount":1180.8,
+        "Expense Description":"Specialist software - renewal"
+    },
+    {
+        "Directorate":"Directorate For Marine",
+        "Merchant Name":"Kk Water Purification",
+        "Merchant Category Name":"Plumbing And Heating Equipment",
+        "Transaction Date":"14\/10\/2026",
+        "Transaction Amount":595.2,
+        "Expense Description":"Vessel scientific equipment"
+    },
+    {
+        "Directorate":"Directorate For Marine",
+        "Merchant Name":"Marine Safety Supplies",
+        "Merchant Category Name":"Boat Dealers",
+        "Transaction Date":"12\/10\/2026",
+        "Transaction Amount":876.59,
+        "Expense Description":"Vessel scientific equipment"
+    },
+    {
+        "Directorate":"Directorate For Marine",
+        "Merchant Name":"Mol Additive X Ltd",
+        "Merchant Category Name":"Miscellaneous And Specialty Retail Stores",
+        "Transaction Date":"22\/10\/2026",
+        "Transaction Amount":524.2,
+        "Expense Description":"Specialist software - renewal"
+    },
+    {
+        "Directorate":"Directorate For Marine",
+        "Merchant Name":"Onboard Maritime Ltd",
+        "Merchant Category Name":"Schools & Educational Svc-Not Elsewhere Classified",
+        "Transaction Date":"07\/10\/2026",
+        "Transaction Amount":1698.02,
+        "Expense Description":"External training course - fees"
+    },
+    {
+        "Directorate":"Directorate For Marine",
+        "Merchant Name":"South Tyneside Col",
+        "Merchant Category Name":"Colleges, Univ, Pro Schools, Junior Colleges",
+        "Transaction Date":"07\/10\/2026",
+        "Transaction Amount":600.0,
+        "Expense Description":"External training course - fees"
+    },
+    {
+        "Directorate":"Directorate For Marine",
+        "Merchant Name":"Sp Batterystation.Co.U",
+        "Merchant Category Name":"Electrical Parts And Equipment",
+        "Transaction Date":"12\/10\/2026",
+        "Transaction Amount":873.65,
+        "Expense Description":"Vessel scientific equipment"
+    },
+    {
+        "Directorate":"Directorate For Marine",
+        "Merchant Name":"Steveweld Ltd",
+        "Merchant Category Name":"Welding Repair",
+        "Transaction Date":"21\/10\/2026",
+        "Transaction Amount":1680.0,
+        "Expense Description":"Specialist software - renewal"
+    },
+    {
+        "Directorate":"Directorate For Marine",
+        "Merchant Name":"The Real Laundry Co.",
+        "Merchant Category Name":"Cleaning, Garment, And Laundry Services",
+        "Transaction Date":"02\/10\/2026",
+        "Transaction Amount":502.68,
+        "Expense Description":"Vessel scientific equipment"
+    },
+    {
+        "Directorate":"Directorate For Marine",
+        "Merchant Name":"Uk.Store.Bambulab.Com",
+        "Merchant Category Name":"Miscellaneous General Merchandise",
+        "Transaction Date":"12\/10\/2026",
+        "Transaction Amount":2889.36,
+        "Expense Description":"Vessel scientific equipment"
+    },
+    {
+        "Directorate":"Directorate For Marine",
+        "Merchant Name":"William Johnston And C",
+        "Merchant Category Name":"Industrial Supplies Not Elsewhere Classified",
+        "Transaction Date":"07\/10\/2026",
+        "Transaction Amount":523.5,
+        "Expense Description":"Vessel scientific equipment"
+    },
+    {
+        "Directorate":"Directorate For Offshore Wind",
+        "Merchant Name":"Mast Scotland",
+        "Merchant Category Name":"Organizations, Charitable And Social Services",
+        "Transaction Date":"27\/10\/2026",
+        "Transaction Amount":594.0,
+        "Expense Description":"External conference - fees"
+    },
+    {
+        "Directorate":"Directorate For People",
+        "Merchant Name":"Posturite Ltd",
+        "Merchant Category Name":"Miscellaneous House Furnishing Specialty Shops",
+        "Transaction Date":"22\/10\/2026",
+        "Transaction Amount":1318.76,
+        "Expense Description":"Office equipment"
+    },
+    {
+        "Directorate":"Directorate For People",
+        "Merchant Name":"Uk Visas And Immigration (Ukvi) - Home Office",
+        "Merchant Category Name":"Government Services-Not Elsewhere Classified",
+        "Transaction Date":"12\/10\/2026",
+        "Transaction Amount":3165.0,
+        "Expense Description":"External consultancy - fees"
+    },
+    {
+        "Directorate":"Directorate For People",
+        "Merchant Name":"Uk Visas And Immigration (Ukvi) - Home Office",
+        "Merchant Category Name":"Government Services-Not Elsewhere Classified",
+        "Transaction Date":"12\/10\/2026",
+        "Transaction Amount":3165.0,
+        "Expense Description":"External consultancy - fees"
+    },
+    {
+        "Directorate":"Directorate For People",
+        "Merchant Name":"Uk Visas And Immigration (Ukvi) - Home Office",
+        "Merchant Category Name":"Government Services-Not Elsewhere Classified",
+        "Transaction Date":"21\/10\/2026",
+        "Transaction Amount":525.0,
+        "Expense Description":"External consultancy - fees"
+    },
+    {
+        "Directorate":"Directorate For People",
+        "Merchant Name":"Uk Visas And Immigration (Ukvi) - Home Office",
+        "Merchant Category Name":"Government Services-Not Elsewhere Classified",
+        "Transaction Date":"22\/10\/2026",
+        "Transaction Amount":3165.0,
+        "Expense Description":"External consultancy - fees"
+    },
+    {
+        "Directorate":"Directorate For People",
+        "Merchant Name":"Uk Visas And Immigration (Ukvi) - Home Office",
+        "Merchant Category Name":"Government Services-Not Elsewhere Classified",
+        "Transaction Date":"23\/10\/2026",
+        "Transaction Amount":525.0,
+        "Expense Description":"External consultancy - fees"
+    },
+    {
+        "Directorate":"Directorate For People",
+        "Merchant Name":"Uk Visas And Immigration (Ukvi) - Home Office",
+        "Merchant Category Name":"Government Services-Not Elsewhere Classified",
+        "Transaction Date":"26\/10\/2026",
+        "Transaction Amount":4485.0,
+        "Expense Description":"External consultancy - fees"
+    },
+    {
+        "Directorate":"Directorate For People",
+        "Merchant Name":"Viking",
+        "Merchant Category Name":"Office And Commercial Furniture",
+        "Transaction Date":"19\/10\/2026",
+        "Transaction Amount":508.34,
+        "Expense Description":"Office equipment"
+    },
+    {
+        "Directorate":"Directorate For People",
+        "Merchant Name":"Www Backcs Co Uk",
+        "Merchant Category Name":"Equip, Furniture, Home Furnshngs Strs (Excpt Appl)",
+        "Transaction Date":"19\/10\/2026",
+        "Transaction Amount":2038.74,
+        "Expense Description":"Office equipment"
+    },
+    {
+        "Directorate":"Directorate For People",
+        "Merchant Name":"Www.Officeboffins.Co.U",
+        "Merchant Category Name":"Equip, Furniture, Home Furnshngs Strs (Excpt Appl)",
+        "Transaction Date":"01\/10\/2026",
+        "Transaction Amount":508.74,
+        "Expense Description":"Office equipment"
+    },
+    {
+        "Directorate":"Directorate For Population Health",
+        "Merchant Name":"Hilton",
+        "Merchant Category Name":"Hilton",
+        "Transaction Date":"09\/10\/2026",
+        "Transaction Amount":570.0,
+        "Expense Description":"External event - room hire"
+    },
+    {
+        "Directorate":"Directorate For Population Health",
+        "Merchant Name":"Hilton",
+        "Merchant Category Name":"Hilton",
+        "Transaction Date":"30\/10\/2026",
+        "Transaction Amount":3942.5,
+        "Expense Description":"Accommodation - fees"
+    },
+    {
+        "Directorate":"Directorate For Public Spending",
+        "Merchant Name":"Redactive",
+        "Merchant Category Name":"Business Services-Not Elsewhere Classified",
+        "Transaction Date":"20\/10\/2026",
+        "Transaction Amount":720.0,
+        "Expense Description":"External conference - fees"
+    },
+    {
+        "Directorate":"Scottish Procurement And Property Directorate",
+        "Merchant Name":"Arnold Clark Toyota",
+        "Merchant Category Name":"Automobile And Truck Dealers-(Used Only)-Sales",
+        "Transaction Date":"26\/10\/2026",
+        "Transaction Amount":530.0,
+        "Expense Description":"Vehicle - maintenance"
+    },
+    {
+        "Directorate":"Scottish Procurement And Property Directorate",
+        "Merchant Name":"Bipsolutions.Com",
+        "Merchant Category Name":"Computer Software Stores",
+        "Transaction Date":"22\/10\/2026",
+        "Transaction Amount":840.0,
+        "Expense Description":"External event - award ceremony"
+    },
+    {
+        "Directorate":"Scottish Procurement And Property Directorate",
+        "Merchant Name":"Clelands Of The Border",
+        "Merchant Category Name":"Auto & Truck Dlrs-Sales,Svc, Reprs,Prts, & Leasing",
+        "Transaction Date":"28\/10\/2026",
+        "Transaction Amount":2249.34,
+        "Expense Description":"Vehicle - maintenance"
+    },
+    {
+        "Directorate":"Scottish Procurement And Property Directorate",
+        "Merchant Name":"North East Specialist",
+        "Merchant Category Name":"Automotive Service Shops",
+        "Transaction Date":"27\/10\/2026",
+        "Transaction Amount":4298.49,
+        "Expense Description":"Vehicle - maintenance"
+    },
+    {
+        "Directorate":"Scottish Procurement And Property Directorate",
+        "Merchant Name":"Station Garage",
+        "Merchant Category Name":"Auto & Truck Dlrs-Sales,Svc, Reprs,Prts, & Leasing",
+        "Transaction Date":"28\/10\/2026",
+        "Transaction Amount":567.92,
+        "Expense Description":"Vehicle - maintenance"
+    },
+    {
+        "Directorate":"Scottish Procurement And Property Directorate",
+        "Merchant Name":"Www.Easternholdings.Co",
+        "Merchant Category Name":"Auto & Truck Dlrs-Sales,Svc, Reprs,Prts, & Leasing",
+        "Transaction Date":"01\/10\/2026",
+        "Transaction Amount":560.05,
+        "Expense Description":"Vehicle - maintenance"
+    }
+]
