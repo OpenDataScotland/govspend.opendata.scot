@@ -293,3 +293,6 @@ dist
 
 # Eleventy
 _site
+
+# Mac system files
+.DS_Store
